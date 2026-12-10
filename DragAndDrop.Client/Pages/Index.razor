@@ -1,6 +1,7 @@
 ﻿@page "/"
-@using Syncfusion.Blazor.FileManager
+@rendermode @(new InteractiveWebAssemblyRenderMode(prerender: false))
 
+<PageTitle>File Manager</PageTitle>
 
 <SfFileManager TValue="FileManagerDirectoryContent" View="ViewType.Details" AllowMultiSelection="false"
                AllowDragAndDrop="true">

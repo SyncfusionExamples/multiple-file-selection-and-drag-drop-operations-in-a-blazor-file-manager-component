@@ -1,73 +1,66 @@
-# Multiple File Selection and Drag Drop Operations in a Blazor File Manager Component
-
-**Repository Description**  
-This repository contains a **Blazor sample project** that demonstrates how to customize **multiple file selection** and **drag‑and‑drop operations** in the Syncfusion **Blazor File Manager** component.
-
-The sample shows how to disable multiple file selection, enable drag‑and‑drop functionality, and restrict drag‑and‑drop operations for specific file types within the File Manager UI.
+# Multiple File Selection and Drag-and-Drop Operations in Blazor File Manager
 
 ## Project Overview
-The purpose of this project is to help developers understand how to control user interactions in the Syncfusion Blazor File Manager. It focuses on configuring selection and drag‑and‑drop behavior to meet application‑specific requirements.
+
+This sample uses the Syncfusion [Blazor File Manager](https://www.syncfusion.com/blazor-components/blazor-file-manager) component in a .NET 10 Blazor Web App with interactive WebAssembly rendering. It demonstrates single-item selection and drag-and-drop restrictions, with file operations handled by the ASP.NET Core server using files under `DragAndDrop/Data/Files`.
 
 ## Features
-- Integration of **Syncfusion Blazor File Manager**
-- Enable drag‑and‑drop operations for files and folders
-- Disable multiple file selection
-- Restrict drag‑and‑drop for specific file types
-- Blazor‑based configuration for interaction control
+
+- Displays files and folders through the Syncfusion `SfFileManager` component.
+- Disables multiple selection with `AllowMultiSelection="false"`.
+- Enables file and folder drag-and-drop.
+- Cancels dragging `.docx` files in the `OnFileDragStart` event.
+- Uses server endpoints for browsing, uploading, downloading, moving, copying, renaming, and other file operations.
 
 ## Prerequisites
-Ensure the following requirements are met before running this project:
-- Visual Studio 2022  
-- .NET SDK compatible with Blazor  
-- Syncfusion Blazor packages  
-- Valid Syncfusion license key (if required)
 
-## How to run the sample
-1. Clone or download the repository to your local machine.
-2. Open the solution file using **Visual Studio 2022**.
-3. Restore the NuGet packages by rebuilding the solution.
-4. After restoring the required packages, run the project from Visual Studio.  
-5. The application starts and displays the Syncfusion Blazor File Manager component.
+- [Visual Studio 2022 version 17.14 or later](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/).
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0).
 
-## Usage
-Once the application is running, you can:
-- Observe single‑file selection behavior in the File Manager
-- Drag and drop allowed files and folders
-- Verify that drag‑and‑drop is restricted for specified file types
+## Installation
 
-This sample is useful for applications that require controlled file interaction patterns.
+### Clone the Repository
 
-## Configuration
-The File Manager interaction settings are configured within the Blazor application. You can customize:
-- Selection behavior (single vs. multiple)
-- Drag‑and‑drop enablement
-- File‑type‑based restrictions
+```bash
+git clone https://github.com/kathiravan4982/multiple-file-selection-and-drag-drop-operations-in-a-blazor-file-manager-component.git
+cd multiple-file-selection-and-drag-drop-operations-in-a-blazor-file-manager-component
+```
 
-## Examples
-- Blazor File Manager with disabled multi‑selection
-- Drag‑and‑drop enabled for valid file types
-- Restricted drag‑and‑drop for specific extensions
+### Run the Application
 
-## Documentation
-- **General Syncfusion documentation:**  
-  https://help.syncfusion.com/
-- **Blazor Introduction:**  
-  https://blazor.syncfusion.com/documentation/introduction
-- **Blazor File Manager – Getting Started:**  
-  https://blazor.syncfusion.com/documentation/file-manager/getting-started-with-web-app
+**Visual Studio 2022**
 
-## Additional Resources
-- Blazor File Manager multiple file selection guide:  
-  https://blazor.syncfusion.com/documentation/file-manager/multiple-file-selection
-- Online File Manager demos:  
-  https://blazor.syncfusion.com/demos/file-manager/overview
+1. Open `DragAndDrop.sln`.
+2. Set `DragAndDrop` as the startup project.
+3. Restore the NuGet packages and build the solution.
+4. Select the `https` launch profile and run the application with `Ctrl+F5`.
+5. Open the URL shown by Visual Studio.
 
-## Troubleshooting
-- Ensure that the Syncfusion license key is registered properly.
-- Verify that NuGet packages are restored successfully.
-- Rebuild and restart the project if configuration changes are not reflected.
-- Check browser and application logs for runtime errors.
+**Visual Studio Code**
 
-## Support
-For detailed API references, interaction customization guidance, and advanced Blazor File Manager scenarios, refer to the Syncfusion Blazor documentation links provided above.
-To get more help, check the [ASP.NET Core Blazor documentation](https://docs.microsoft.com/en-us/aspnet/core/blazor).
+1. Open the cloned repository folder in Visual Studio Code.
+2. Open the integrated terminal and restore the packages:
+
+```bash
+dotnet restore DragAndDrop.sln
+```
+
+3. Run the server project with the HTTPS profile:
+
+```bash
+dotnet run --project DragAndDrop/DragAndDrop.csproj --launch-profile https
+```
+
+4. Open the local URL displayed in the terminal after the application starts.
+
+## Support and Feedback
+
+- For product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
+- To report an issue specific to this sample, use the [GitHub issues page](https://github.com/kathiravan4982/multiple-file-selection-and-drag-drop-operations-in-a-blazor-file-manager-component/issues).
+- [Blazor File Manager documentation](https://help.syncfusion.com/file-manager-sdk/blazor/getting-started-with-web-app)
+- [Multiple file selection documentation](https://help.syncfusion.com/file-manager-sdk/blazor/multiple-file-selection)
+- [File Manager demos](https://blazor.syncfusion.com/demos/file-manager/overview?theme=bootstrap5)
+
+## License
+
+This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications.
